@@ -1,0 +1,10 @@
+## steps 
+
+- Intel RealSense SDK Installation
+- ROS Wrapper for Intel RealSense Devices Installation
+- Testing the installed Software
+
+## references 
+
+- https://www.mouser.com/applications/getting-started-with-realsense-d455/
+- https://blog.csdn.net/qq_40186909/article/details/113104595
